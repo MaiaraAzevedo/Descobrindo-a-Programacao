@@ -1,0 +1,82 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Descobrindo a Programação</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Descobrindo a Programação</h1>
+    <nav>
+      <a href="#programacao">Programação</a>
+      <a href="#logica">Lógica</a>
+      <a href="#algoritmo">Algoritmos</a>
+      <a href="#quiz">Quiz</a>
+    </nav>
+  </header>  <section id="programacao">
+    <h2>O que é Programação?</h2>
+    <p>Programação é o processo de criar instruções, ou código, que orientam um computador a realizar uma tarefa específica.  É o meio pelo qual "comunicamos" à máquina o que desejamos que ela faça, possibilitando o desenvolvimento de softwares, aplicativos, sites e sistemas complexos que permeiam quase todos os aspectos do nosso cotidiano.  Para isso, empregam-se diversas linguagens de programação, como Python, JavaScript ou C++, que funcionam como os "dialetos" compreendidos pelos computadores.</p>
+<p><strong>Como funciona:</strong></p>
+   <p>Instruções e lógica: a programação consiste na elaboração de um conjunto de instruções lógicas e minuciosas.  Considere um aplicativo de celular: cada ação que você realiza, como enviar uma mensagem, é fruto de comandos programados. 
+    <p>Linguagens de programação: são utilizadas para criar o código.  Cada linguagem possui sua própria sintaxe e é mais apropriada para variados tipos de projetos, como desenvolvimento web, mobile, inteligência artificial, entre outros. </p>
+    <p>Desenvolvimento de software: o processo vai além da simples codificação.  Além disso, envolve o planejamento, a realização de testes e a manutenção do programa para assegurar que ele opere de maneira adequada e resolva o problema proposto.</p>
+    <p>Presente no cotidiano: está em tudo, desde aplicativos móveis e websites até sistemas de automóveis e eletrodomésticos inteligentes.</p>
+<p>Criação de soluções: Permite transformar ideias em soluções reais, como desenvolver um novo aplicativo ou otimizar um processo industrial. </p>
+    <p>Desenvolvimento de habilidades: Aprender a programar desenvolve o pensamento lógico, a resolução de problemas e o raciocínio crítico. </p>
+</section>  <section id="logica">
+    <h2>O que é Lógica de Programação?</h2>
+    <p>A lógica de programação é o método de raciocínio empregado para solucionar problemas por meio de código.  É como montar um quebra-cabeça: é necessário compreender as peças (informações), refletir sobre a melhor sequência para montá-las (passos) e alcançar a imagem completa (solução).</p>
+        <p><strong>Ela abrange:</strong></p>
+        <p>- Raciocínio lógico: pensar de maneira organizada e coerente</p>
+        <p>- Ordem de ações: determinar o que vem primeiro, o que vem depois e o que vem por último.</p>
+        <p>- Tomada de decisões: empregar condições (como "se isso ocorrer, faça aquilo")</p>
+        <p>- Repetições: executar ações novamente quando necessário (como em um loop)</p>
+        <p>Na prática:</p>
+            <p>Quando você aprende lógica de programação, está treinando seu cérebro para pensar como um programador. Antes de escrever o código, você entende o problema, planeja a solução e só depois transforma isso em comandos que o computador entende.
+            </p>
+  </section>  <section id="algoritmo">
+    <h2>O que são Algoritmos?</h2>
+    <p>São basicamente conjuntos de regras e procedimentos lógicos perfeitamente definidos, que levam à solução de um problema em um número finito de etapas.</p>
+
+        <p>Sequência lógica, finita e definida de instruções que devem ser seguidas para resolver um problema ou executar uma tarefa.</p>
+
+        <p>O Algoritmo é como a receita de um bolo, existem ingredientes e passo a passo, indicando o que e como fazer. Na programação, um algoritmo define passos lógicos que o computador deve seguir para resolver um problema, como calcular uma média, ordenar uma lista ou validar uma senha. 
+    </p>
+</section> 
+<h2>🧠 Mini Quiz: O que pode ser programado?</h2>
+<p>Qual dessas tarefas pode ser programada por um computador?</p>
+<form id="quiz">
+  <label><input type="radio" name="resposta" value="a"> Criar uma lista de tarefas e organizá-la por prioridade</label><br>
+  <label><input type="radio" name="resposta" value="b"> Ter empatia por outras pessoas</label><br>
+  <label><input type="radio" name="resposta" value="c"> Escrever uma poesia com sentimentos próprios</label><br>
+  <label><input type="radio" name="resposta" value="d"> Tomar decisões com base em intuição</label><br><br>
+  <button type="button" onclick="verificarResposta()">Verificar</button>
+</form>
+<p id="resultado"></p>
+
+<script>
+  function verificarResposta() {
+    const selecionada = document.querySelector('input[name="resposta"]:checked');
+    const resultado = document.getElementById("resultado");
+
+    if (!selecionada) {
+      resultado.textContent = "Por favor, selecione uma opção.";
+      return;
+    }
+
+    if (selecionada.value === "a") {
+      resultado.textContent = "✅ Correto! Computadores podem ser programados para organizar listas com base em regras lógicas.";
+    } else if (selecionada.value === "c") {
+      resultado.textContent = "❌ Quase! Computadores podem gerar poesias, mas não têm sentimentos próprios — eles apenas seguem padrões.";
+    } else {
+      resultado.textContent = "❌ Ops! Essa tarefa não pode ser programada por um computador.";
+    }
+  }
+</script>
+ <footer>
+    <p> Maiara Azevedo</p>
+    <p>2025</p>
+</footer>
+</body>
+</html>
